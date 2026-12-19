@@ -26,3 +26,6 @@ temp/
 coverage/
 build/
 target/
+node_modules/
+dist/
+*.log
